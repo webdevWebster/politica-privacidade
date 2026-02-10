@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidade — Kamaplay</title>
+    <meta
+      name="description"
+      content="Política de Privacidade do aplicativo Kamaplay."
+    />
+
+    <style>
+      :root {
+        --bg: #0b1220;
+        --card: rgba(255, 255, 255, 0.06);
+        --stroke: rgba(255, 255, 255, 0.12);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.72);
+        --accent: #41d1ff;
+        --accent2: #7c5cff;
+        --shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+        --radius: 18px;
+        --maxw: 900px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          Helvetica,
+          Arial,
+          "Apple Color Emoji",
+          "Segoe UI Emoji";
+        color: var(--text);
+        background:
+          radial-gradient(
+            900px 600px at 10% 10%,
+            rgba(124, 92, 255, 0.22),
+            transparent 55%
+          ),
+          radial-gradient(
+            900px 600px at 90% 15%,
+            rgba(65, 209, 255, 0.18),
+            transparent 55%
+          ),
+          radial-gradient(
+            1200px 800px at 50% 120%,
+            rgba(0, 255, 179, 0.1),
+            transparent 60%
+          ),
+          var(--bg);
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      header {
+        padding: 42px 18px 22px;
+      }
+      .wrap {
+        max-width: var(--maxw);
+        margin: 0 auto;
+      }
+
+      .top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 14px;
+        border: 1px solid var(--stroke);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 13px;
+        backdrop-filter: blur(10px);
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 99px;
+        background: linear-gradient(135deg, var(--accent), var(--accent2));
+        box-shadow: 0 0 0 4px rgba(65, 209, 255, 0.12);
+      }
+
+      h1 {
+        margin: 12px 0 6px;
+        font-size: clamp(26px, 3.6vw, 40px);
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+      }
+
+      .sub {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+        max-width: 70ch;
+      }
+
+      main {
+        padding: 0 18px 46px;
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--stroke);
+        box-shadow: var(--shadow);
+        border-radius: var(--radius);
+        padding: 24px;
+        backdrop-filter: blur(12px);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .toc {
+        padding: 16px;
+        border: 1px dashed rgba(255, 255, 255, 0.18);
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.04);
+      }
+      .toc strong {
+        display: block;
+        margin-bottom: 10px;
+        letter-spacing: 0.02em;
+      }
+      .toc a {
+        display: inline-block;
+        margin: 6px 10px 0 0;
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(0, 0, 0, 0.12);
+        color: var(--text);
+        font-size: 13px;
+      }
+      .toc a:hover {
+        border-color: rgba(65, 209, 255, 0.35);
+        text-decoration: none;
+      }
+
+      section {
+        padding: 18px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      section:first-of-type {
+        border-top: 0;
+        padding-top: 6px;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .num {
+        width: 28px;
+        height: 28px;
+        border-radius: 10px;
+        display: inline-grid;
+        place-items: center;
+        background: linear-gradient(
+          135deg,
+          rgba(65, 209, 255, 0.22),
+          rgba(124, 92, 255, 0.2)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        color: var(--text);
+        font-weight: 700;
+        font-size: 13px;
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--text);
+      }
+      ul {
+        margin: 0 0 12px 18px;
+        padding: 0;
+        color: var(--text);
+      }
+      li {
+        margin: 8px 0;
+        color: var(--text);
+      }
+
+      .note {
+        margin-top: 10px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: rgba(0, 0, 0, 0.22);
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 3px 9px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--muted);
+        font-size: 12px;
+        margin-left: 8px;
+      }
+
+      footer {
+        padding: 22px 18px 44px;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+
+      .footerbox {
+        max-width: var(--maxw);
+        margin: 0 auto;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 18px;
+      }
+
+      @media (min-width: 860px) {
+        .card {
+          padding: 30px;
+        }
+        section {
+          padding: 20px 0;
+        }
+      }
+
+      @media print {
+        body {
+          background: #fff;
+          color: #111;
+        }
+        .card {
+          box-shadow: none;
+          background: #fff;
+          border: 1px solid #ddd;
+        }
+        a {
+          color: #111;
+          text-decoration: underline;
+        }
+        .badge,
+        .toc a {
+          border: 1px solid #ddd;
+          background: #f7f7f7;
+          color: #111;
+        }
+        .num {
+          background: #f2f2f2;
+          border: 1px solid #ddd;
+          color: #111;
+        }
+        .note {
+          background: #f7f7f7;
+          border: 1px solid #ddd;
+          color: #111;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="top">
+          <div class="badge">
+            <span class="dot" aria-hidden="true"></span>
+            Política de Privacidade <span class="pill">Play Store</span>
+          </div>
+
+          <div class="badge">
+            Última atualização:
+            <strong style="color: var(--text); font-weight: 600"
+              >10/02/2026</strong
+            >
+          </div>
+        </div>
+
+        <h1>
+          Política de Privacidade —
+          <span
+            style="
+              background: linear-gradient(
+                135deg,
+                var(--accent),
+                var(--accent2)
+              );
+              -webkit-background-clip: text;
+              background-clip: text;
+              color: transparent;
+            "
+          >
+            Kamaplay
+          </span>
+        </h1>
+
+        <p class="sub">
+          A sua privacidade é importante para nós. Esta Política de Privacidade
+          explica como o aplicativo
+          <strong>Kamaplay</strong> (“App”) coleta, usa e protege informações.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <div class="card">
+          <div class="grid">
+            <div class="toc" aria-label="Sumário">
+              <strong>Ir direto ao ponto:</strong>
+              <a href="#quem-somos">1. Quem somos</a>
+              <a href="#dados-coletamos">2. Dados que coletamos</a>
+              <a href="#como-usamos">3. Como usamos os dados</a>
+              <a href="#compartilhamento">4. Compartilhamento de dados</a>
+              <a href="#armazenamento">5. Armazenamento e retenção</a>
+              <a href="#seguranca">6. Segurança</a>
+              <a href="#direitos">7. Direitos do usuário</a>
+              <a href="#menores">8. Privacidade de menores</a>
+              <a href="#alteracoes">9. Alterações nesta política</a>
+              <a href="#contato">10. Contato</a>
+            </div>
+
+            <section id="quem-somos">
+              <h2><span class="num">1</span> Quem somos</h2>
+              <p>O App é operado por <strong>Webster Araujo</strong>.</p>
+              <p>
+                Contato: <strong>kamaplayapp@gmail.com</strong> (troque pelo seu
+                e-mail real)
+              </p>
+            </section>
+
+            <section id="dados-coletamos">
+              <h2><span class="num">2</span> Dados que coletamos</h2>
+              <p>
+                O <strong>Kamaplay</strong> pode coletar as seguintes
+                informações, conforme o uso do App:
+              </p>
+              <ul>
+                <li>
+                  <strong>Dados de conta e login:</strong> nome, e-mail (e/ou
+                  telefone) e credenciais necessárias para autenticação e acesso
+                  ao App.
+                </li>
+                <li>
+                  <strong>Preferências informadas no App:</strong> informações
+                  fornecidas voluntariamente para personalizar a experiência e
+                  funcionalidades do Kamaplay.
+                </li>
+                <li>
+                  <strong>Dados técnicos e de uso:</strong> modelo do
+                  dispositivo, versão do sistema, idioma, registros de falhas e
+                  dados básicos de diagnóstico para melhorar o desempenho e a
+                  estabilidade.
+                </li>
+              </ul>
+
+              <div class="note">
+                <strong>Importante:</strong> o Kamaplay é destinado a
+                <strong>adultos (18+)</strong>. Não utilize o App se você for
+                menor de 18 anos.
+              </div>
+            </section>
+
+            <section id="como-usamos">
+              <h2><span class="num">3</span> Como usamos os dados</h2>
+              <p>Usamos os dados para:</p>
+              <ul>
+                <li>
+                  fornecer as funcionalidades do App (conta, login e
+                  personalização por preferências);
+                </li>
+                <li>
+                  manter e melhorar o App, corrigir erros e garantir segurança;
+                </li>
+                <li>responder solicitações de suporte.</li>
+              </ul>
+            </section>
+
+            <section id="compartilhamento">
+              <h2><span class="num">4</span> Compartilhamento de dados</h2>
+              <p>
+                Não vendemos dados pessoais. Podemos compartilhar informações
+                apenas quando necessário:
+              </p>
+              <ul>
+                <li>
+                  com provedores de serviços usados pelo App (ex.: hospedagem,
+                  autenticação, banco de dados, analytics), estritamente para
+                  operar o App;
+                </li>
+                <li>
+                  para cumprir obrigações legais ou responder solicitações de
+                  autoridades.
+                </li>
+              </ul>
+
+              <p><strong>Serviços de terceiros (se aplicável):</strong></p>
+              <ul>
+                <li>
+                  Firebase / Google Analytics / Crashlytics / Gateway de
+                  pagamento / Outros
+                </li>
+              </ul>
+
+              <div class="note">
+                Se você não usa serviços de terceiros, substitua a seção acima
+                por: “O App não compartilha dados com terceiros.”
+              </div>
+            </section>
+
+            <section id="armazenamento">
+              <h2><span class="num">5</span> Armazenamento e retenção</h2>
+              <p>Os dados podem ser armazenados:</p>
+              <ul>
+                <li>localmente no dispositivo e/ou</li>
+                <li>em servidores utilizados pelo App (se houver backend).</li>
+              </ul>
+              <p>
+                Mantemos os dados pelo tempo necessário para fornecer o serviço,
+                ou até solicitação de exclusão, quando aplicável.
+              </p>
+            </section>
+
+            <section id="seguranca">
+              <h2><span class="num">6</span> Segurança</h2>
+              <p>
+                Adotamos medidas técnicas e organizacionais para proteger dados
+                contra acesso não autorizado, alteração, divulgação ou
+                destruição. Ainda assim, nenhum sistema é 100% seguro.
+              </p>
+            </section>
+
+            <section id="direitos">
+              <h2><span class="num">7</span> Direitos do usuário</h2>
+              <p>Você pode solicitar:</p>
+              <ul>
+                <li>acesso, correção ou exclusão de dados;</li>
+                <li>exclusão de conta (se houver).</li>
+              </ul>
+              <p>
+                Para isso, entre em contato:
+                <strong>suporte@kamaplay.com</strong> (troque pelo seu e-mail
+                real).
+              </p>
+            </section>
+
+            <section id="menores">
+              <h2><span class="num">8</span> Privacidade de menores</h2>
+              <p>
+                O App não é direcionado a menores de <strong>18 anos</strong>.
+                Não coletamos intencionalmente dados de menores.
+              </p>
+            </section>
+
+            <section id="alteracoes">
+              <h2><span class="num">9</span> Alterações nesta política</h2>
+              <p>
+                Podemos atualizar esta política periodicamente. A versão mais
+                recente estará sempre disponível no link informado na Google
+                Play.
+              </p>
+            </section>
+
+            <section id="contato">
+              <h2><span class="num">10</span> Contato</h2>
+              <p>
+                Dúvidas sobre privacidade:
+                <strong>suporte@kamaplay.com</strong> (troque pelo seu e-mail
+                real)
+              </p>
+              <p>Responsável: <strong>Webster Araujo</strong></p>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footerbox">
+        <div>© <span id="year"></span> Webster Araujo — Kamaplay</div>
+        <div style="margin-top: 6px">
+          Esta página serve como link público de Política de Privacidade para
+          publicação na Google Play.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
